@@ -1,4 +1,12 @@
 
+### 🌟 Associated Publication
+
+**The core analysis and pipelines in this repository are thoroughly detailed in our publication in *Water Research*.** 
+
+If our code, pipelines, or analytical approaches assist you in your work, we would greatly appreciate it if you could cite us:
+
+> **Tang, Q.; Zhang, Y.; Rios, D.; Ruan, C.; Liu, B.; Rocha, U.; Shen, P.; Wei, Y.; Deng, Y.; Zhang, J.*; Hermann, H.** Virus-Mediated Fate of Antimicrobial Resistance Genes in Livestock Manure Anaerobic Digestion. *Water Research* **2026**, *305*, 126401. 
+> 🔗 **DOI:** [https://doi.org/10.1016/j.watres.2026.126401](https://doi.org/10.1016/j.watres.2026.126401)
 
 # Anaerobic Digestion Metagenomics Analysis Pipeline
 
